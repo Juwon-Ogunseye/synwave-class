@@ -4,6 +4,8 @@
 
 Beginner level
 
+> This is the best project.
+
 # **Your First Open-Source Contribution**
 
 Repository: [github.com/Juwon-Ogunseye/synwave-class](https://github.com/Juwon-Ogunseye/synwave-class?utm_source=chatgpt.com)
