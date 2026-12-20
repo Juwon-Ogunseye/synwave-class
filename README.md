@@ -1,3 +1,52 @@
+# Simple Calculator
+
+**Contributor:** Sunday Amoo
+
+## Project Description
+
+This is a beginner-friendly Python calculator created as part of the Synwave Academy practical assignment.
+
+The calculator allows users to perform four basic mathematical operations:
+
+- Addition
+- Subtraction
+- Multiplication
+- Division
+
+It also handles invalid inputs and prevents division by zero.
+
+## How to Run the Program
+
+1. Make sure Python is installed on your computer.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Run the following command:
+
+```bash
+python calculator.py
+```
+
+## Example Output
+
+```text
+Welcome to the Simple Calculator!
+
+===== SIMPLE CALCULATOR =====
+1. Add
+2. Subtract
+3. Multiply
+4. Divide
+5. Exit
+
+Choose an option: 1
+Enter the first number: 10
+Enter the second number: 5
+
+Result: 10.0 + 5.0 = 15.0
+```
+
+
+
 ## **Synwave Academy – Practical Assignment**
 
 **Claude + Python + GitHub**
