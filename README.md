@@ -174,3 +174,7 @@ Terminal screenshot captured
 **Deadline:** Saturday, 19th December 2026 — 11:59 PM (WAT)..
 
 **Remember:** The goal is not just to build a Python application with AI. The goal is to learn how developers collaborate, use Git, contribute to repositories and submit Pull Requests in real-world software development. 🚀
+
+### **Contributors**
+
+- **Mr. Sundy** — he came pretty late.
